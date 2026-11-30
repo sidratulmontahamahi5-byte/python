@@ -1,0 +1,10 @@
+i=1
+while i<=20:
+    print(i)
+    i=i+1
+print("program end")
+#another
+i=1
+while i<=20:
+    print("bangladesh")
+    i=i+1
